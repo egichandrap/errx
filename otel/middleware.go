@@ -2,7 +2,7 @@ package otelutil
 
 import (
 	"context"
-	"errx/cores"
+	"github.com/egichandrap/errx/cores"
 
 	"go.opentelemetry.io/otel/trace"
 )

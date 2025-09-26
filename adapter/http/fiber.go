@@ -1,7 +1,8 @@
 package http
 
 import (
-	"errx/cores"
+	"github.com/egichandrap/errx/cores"
+
 	"net/http"
 
 	"github.com/gofiber/fiber/v2"

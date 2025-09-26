@@ -1,9 +1,9 @@
 package main
 
 import (
-	httpadapter "errx/adapter/http"
-	"errx/codes"
-	"errx/cores"
+	httpadapter "github.com/egichandrap/errx/adapter/http"
+	"github.com/egichandrap/errx/codes"
+	"github.com/egichandrap/errx/cores"
 	"net/http"
 )
 

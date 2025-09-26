@@ -2,7 +2,9 @@ package http
 
 import (
 	"encoding/json"
-	"errx/cores"
+
+	"github.com/egichandrap/errx/cores"
+
 	"net/http"
 )
 

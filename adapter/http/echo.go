@@ -1,8 +1,9 @@
 package http
 
 import (
-	"errx/cores"
 	"net/http"
+
+	"github.com/egichandrap/errx/cores"
 
 	"github.com/labstack/echo/v4"
 )

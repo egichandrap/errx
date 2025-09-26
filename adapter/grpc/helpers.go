@@ -1,7 +1,7 @@
 package grpc
 
 import (
-	"errx/cores"
+	"github.com/egichandrap/github.com/egichandrap/errx/cores"
 
 	statuspkg "google.golang.org/grpc/status"
 )

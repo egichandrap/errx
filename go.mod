@@ -1,4 +1,4 @@
-module errx
+module github.com/egichandrap/errx
 
 go 1.24.0
 

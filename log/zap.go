@@ -1,7 +1,7 @@
 package log
 
 import (
-	"errx/cores"
+	"github.com/egichandrap/errx/cores"
 
 	"go.uber.org/zap"
 )

@@ -1,11 +1,11 @@
-# errx — Full repository (files + README) — Ultimate Go error handling library
+# github.com/egichandrap/errx — Full repository (files + README) — Ultimate Go error handling library
 
-This canvas contains the complete repository files for `errx`, including a detailed `README.md` with full usage instructions.
+This canvas contains the complete repository files for `github.com/egichandrap/errx`, including a detailed `README.md` with full usage instructions.
 
 Repo Layout:
 
 ```
-errx/
+github.com/egichandrap/errx/
 ├─ go.mod
 ├─ README.md
 ├─ cores/
@@ -52,17 +52,17 @@ errx/
 ### Installation
 
 ```bash
-go get github.com/egichandrap/errx
+go get github.com/egichandrap/github.com/egichandrap/errx
 ```
 
 ### Basic Usage
 
 ```go
-import "github.com/egichandrap/errx/cores"
+import "github.com/egichandrap/github.com/egichandrap/errx/cores"
 
 func DoSomething() error {
     if somethingWrong {
-        return errx.New(errx.CodeInvalidArgument, "invalid input").WithMetadata("field", "username")
+        return github.com/egichandrap/errx.New(github.com/egichandrap/errx.CodeInvalidArgument, "invalid input").WithMetadata("field", "username")
     }
     return nil
 }
@@ -73,16 +73,16 @@ func DoSomething() error {
 ```go
 err := someFunc()
 if err != nil {
-    return errx.Wrap(err, errx.CodeInternal, "failed processing user request")
+    return github.com/egichandrap/errx.Wrap(err, github.com/egichandrap/errx.CodeInternal, "failed processing user request")
 }
 ```
 
 ### Multi-error
 
 ```go
-m := errx.NewMulti()
-m.Add(errx.New(errx.CodeInvalidArgument, "field A required"))
-m.Add(errx.New(errx.CodeInvalidArgument, "field B required"))
+m := github.com/egichandrap/errx.NewMulti()
+m.Add(github.com/egichandrap/errx.New(github.com/egichandrap/errx.CodeInvalidArgument, "field A required"))
+m.Add(github.com/egichandrap/errx.New(github.com/egichandrap/errx.CodeInvalidArgument, "field B required"))
 
 if m.HasErrors() {
     return m
@@ -94,7 +94,7 @@ if m.HasErrors() {
 **net/http**
 
 ```go
-import "github.com/egichandrap/errx/adapters/http"
+import "github.com/egichandrap/github.com/egichandrap/errx/adapters/http"
 
 func handler(w http.ResponseWriter, r *http.Request) {
     err := DoSomething()
@@ -108,7 +108,7 @@ func handler(w http.ResponseWriter, r *http.Request) {
 **Gin**
 
 ```go
-import errxgin "github.com/egichandrap/errx/adapters/http"
+import errxgin "github.com/egichandrap/github.com/egichandrap/errx/adapters/http"
 
 r := gin.Default()
 r.Use(errxgin.Middleware())
@@ -138,7 +138,7 @@ app.Use(errxfiber.Middleware())
 ### gRPC Integration
 
 ```go
-import errxgrpc "github.com/egichandrap/errx/adapters/grpc"
+import errxgrpc "github.com/egichandrap/github.com/egichandrap/errx/adapters/grpc"
 
 opts := []grpc.ServerOption{
     grpc.UnaryInterceptor(errxgrpc.UnaryServerInterceptor()),
@@ -165,7 +165,7 @@ errxlog.WithLogrus(logger)
 ### OpenTelemetry Integration
 
 ```go
-import errxotel "github.com/egichandrap/errx/otel"
+import errxotel "github.com/egichandrap/github.com/egichandrap/errx/otel"
 
 r.Use(errxotel.Middleware())
 ```
@@ -185,11 +185,6 @@ Run tests:
 ```bash
 go test ./...
 ```
-
-### CI/CD
-
-* `.github/workflows/ci.yml` runs Go tests and lint.
-* `.github/workflows/release.yml` tags a release when pushing to `main`.
 
 ---
 

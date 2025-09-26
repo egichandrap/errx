@@ -2,7 +2,7 @@ package grpc
 
 import (
 	"context"
-	"errx/cores"
+	"github.com/egichandrap/errx/cores"
 
 	grpc "google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
